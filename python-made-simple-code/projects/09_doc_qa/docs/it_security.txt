@@ -1,0 +1,9 @@
+Sunrise Tech IT Security Rules
+
+Passwords. Your password must be at least 12 characters long. Never share it, not even with the IT help desk. Passwords are changed every 180 days.
+
+Two-step login. Two-step login is compulsory for email, the HR portal and the code repository. Use the authenticator app, not SMS, where the service allows it.
+
+Devices. Lock your screen whenever you leave your desk. Company laptops are encrypted and must not be lent to family members. Personal USB drives must not be connected to a company laptop.
+
+Reporting. If you click a suspicious link or lose a device, tell the IT help desk at once on extension 4200. Reporting quickly is never punished.

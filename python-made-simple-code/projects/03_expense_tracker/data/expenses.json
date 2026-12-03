@@ -1,0 +1,26 @@
+[
+  {
+    "day": "2026-11-28",
+    "amount": 450.0,
+    "category": "travel",
+    "note": "Bus pass"
+  },
+  {
+    "day": "2026-12-01",
+    "amount": 1250.5,
+    "category": "food",
+    "note": "Monthly groceries"
+  },
+  {
+    "day": "2026-12-02",
+    "amount": 2100.0,
+    "category": "food",
+    "note": "Family dinner"
+  },
+  {
+    "day": "2026-12-03",
+    "amount": 1800.0,
+    "category": "travel",
+    "note": "Train tickets"
+  }
+]

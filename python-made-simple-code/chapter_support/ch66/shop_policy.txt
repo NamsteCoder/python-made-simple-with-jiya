@@ -1,0 +1,17 @@
+Delivery
+We deliver across India. Orders are sent within 2 working days. Delivery takes 3 to 7 days depending on the city. Delivery is free for orders above Rs. 500. For smaller orders the delivery charge is Rs. 50.
+
+Returns
+You may return any book within 10 days of delivery if it is unused and in its original condition. Sale items cannot be returned. To start a return, email help@jiyabooks.example with your order number.
+
+Refunds
+Refunds are paid to the original payment method within 5 working days after we receive the returned book. The delivery charge is not refunded.
+
+Payment
+We accept UPI, debit cards, credit cards and net banking. Cash on delivery is available for orders up to Rs. 2000.
+
+Gift wrapping
+Gift wrapping is available for Rs. 30 per book. You can add a short message of up to 100 characters.
+
+Opening hours
+Our shop in Pune is open from 10 am to 8 pm, Monday to Saturday. It is closed on Sundays and public holidays.

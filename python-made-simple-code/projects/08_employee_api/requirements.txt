@@ -1,0 +1,6 @@
+fastapi[standard]
+pydantic
+PyJWT
+python-dotenv
+pytest
+httpx
